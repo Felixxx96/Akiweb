@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AkiOutdoorRent — Sewa Perlengkapan Outdoor Premium</title>
+    <meta name="description"
+        content="Sewa perlengkapan outdoor berkualitas tinggi untuk petualangan Anda. Jaket, tenda, tas carrier, sleeping bag, dan lainnya.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="#home" class="nav-brand">
+                <span class="brand-icon">⛰️</span>
+                <span class="brand-text">Aki<span class="brand-accent">Outdoor</span></span>
+            </a>
+
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Beranda</a></li>
+                <li><a href="#products" class="nav-link">Produk</a></li>
+                <li><a href="#about" class="nav-link">Tentang</a></li>
+                <li><a href="#contact" class="nav-link">Kontak</a></li>
+            </ul>
+
+            <div class="cart-icon" id="cartToggle">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="8" cy="21" r="1" />
+                    <circle cx="19" cy="21" r="1" />
+                    <path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12" />
+                </svg>
+                <span class="cart-count">0</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-particles" id="heroParticles"></div>
+        <div class="hero-content">
+            <span class="hero-badge">🏕️ Sewa Perlengkapan Outdoor #1</span>
+            <h1 class="hero-title">Petualangan<br><span class="gradient-text">Dimulai Di Sini</span></h1>
+            <p class="hero-subtitle">Sewa perlengkapan outdoor berkualitas premium untuk setiap petualangan Anda — dari
+                puncak gunung hingga tepi pantai.</p>
+            <div class="hero-buttons">
+                <a href="#products" class="btn-primary">
+                    <span>Jelajahi Produk</span>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M5 12h14" />
+                        <path d="m12 5 7 7-7 7" />
+                    </svg>
+                </a>
+                <a href="#about" class="btn-secondary">Tentang Kami</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number">500+</span>
+                    <span class="stat-label">Pelanggan Puas</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number">50+</span>
+                    <span class="stat-label">Alat Tersedia</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number">5⭐</span>
+                    <span class="stat-label">Rating</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Filter Section -->
+    <section class="filter-section" id="filterSection">
+        <div class="container">
+            <div class="filter-header">
+                <h2 class="section-subtitle">Kategori Produk</h2>
+            </div>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-category="all">
+                    <span>🎯</span> Semua
+                </button>
+                <button class="filter-btn" data-category="jaket">
+                    <span>🧥</span> Jaket
+                </button>
+                <button class="filter-btn" data-category="tenda">
+                    <span>⛺</span> Tenda
+                </button>
+                <button class="filter-btn" data-category="tas">
+                    <span>🎒</span> Tas Carrier
+                </button>
+                <button class="filter-btn" data-category="sleeping">
+                    <span>😴</span> Sleeping Bag
+                </button>
+                <button class="filter-btn" data-category="lainnya">
+                    <span>🔧</span> Lainnya
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Koleksi Kami</span>
+                <h2 class="section-title">Perlengkapan <span class="gradient-text">Premium</span></h2>
+                <p class="section-desc">Peralatan outdoor terbaik yang terawat dan siap menemani petualanganmu</p>
+            </div>
+            <div class="products-grid" id="productsGrid">
+                <!-- Products will be inserted here by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-visual">
+                    <div class="about-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=600&h=400&fit=crop"
+                            alt="Camping outdoor" class="about-img" loading="lazy">
+                        <div class="about-float-card">
+                            <span class="float-icon">🏆</span>
+                            <div>
+                                <strong>3+ Tahun</strong>
+                                <p>Pengalaman</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <span class="section-badge">Tentang Kami</span>
+                    <h2 class="section-title">Mengapa Memilih <span class="gradient-text">AkiOutdoor?</span></h2>
+                    <p class="about-desc">Kami menyediakan perlengkapan outdoor berkualitas tinggi dengan harga sewa
+                        yang terjangkau. Semua barang kami terawat dengan baik dan siap menemani petualangan Anda.</p>
+                    <div class="features">
+                        <div class="feature-item">
+                            <div class="feature-icon-wrap">
+                                <span>✅</span>
+                            </div>
+                            <div>
+                                <h4>Kualitas Terjamin</h4>
+                                <p>Semua produk dalam kondisi prima & terawat</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon-wrap">
+                                <span>💰</span>
+                            </div>
+                            <div>
+                                <h4>Harga Terjangkau</h4>
+                                <p>Harga sewa kompetitif & transparan</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon-wrap">
+                                <span>🚚</span>
+                            </div>
+                            <div>
+                                <h4>Pengiriman Cepat</h4>
+                                <p>Layanan antar jemput tersedia</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Hubungi Kami</span>
+                <h2 class="section-title">Mari <span class="gradient-text">Terhubung</span></h2>
+                <p class="section-desc">Ada pertanyaan? Jangan ragu untuk menghubungi kami</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="contact-icon-wrap">📱</div>
+                    <h4>Telepon</h4>
+                    <p>+62 878-4401-6519</p>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon-wrap">📧</div>
+                    <h4>Email</h4>
+                    <p>dwifakhri@gmail.com</p>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon-wrap">📍</div>
+                    <h4>Alamat</h4>
+                    <p>Jl. Blimbing Sumberejo, Lumajang</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="brand-icon">⛰️</span>
+                    <span class="brand-text">Aki<span class="brand-accent">Outdoor</span></span>
+                </div>
+                <p class="footer-text">Perlengkapan outdoor terpercaya untuk setiap petualangan.</p>
+                <div class="footer-divider"></div>
+                <p class="footer-copy">&copy; 2026 AkiOutdoorRent. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal Cart -->
+    <div id="cartModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>🛒 Keranjang Sewa</h2>
+                <button class="close" id="closeModal">&times;</button>
+            </div>
+            <div id="cartItems"></div>
+            <div class="cart-total">
+                <h3>Total: <span id="totalPrice">Rp 0</span></h3>
+                <button class="btn-primary btn-checkout" onclick="checkout()">
+                    <span>Checkout via WhatsApp</span>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M5 12h14" />
+                        <path d="m12 5 7 7-7 7" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
